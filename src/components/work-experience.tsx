@@ -185,7 +185,7 @@ export function ExperiencePositionItem({
 
         <CollapsibleContent className="overflow-hidden duration-300 data-[state=closed]:animate-collapsible-up data-[state=open]:animate-collapsible-down">
           {position.description && (
-            <Prose className="pt-2 pl-3">
+            <Prose className="pt-2 pl-4">
               <ReactMarkdown>{position.description}</ReactMarkdown>
             </Prose>
           )}
